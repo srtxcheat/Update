@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>update | pending</title>
+  <style>
+    /* RESET — absolute black canvas, no distractions */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* full black foundation — nothing but pure darkness */
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #000000;
+    }
+
+    body {
+      /* flex-perfect center — message floats in void */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      /* no unwanted scrollbars, clean infinite black */
+      overflow: hidden;
+      /* subtle font smoothing for clarity */
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      /* optional: makes selection less intrusive, but still copyable */
+      background-color: #000000;
+    }
+
+    /* the only element that exists: the promise of tomorrow */
+    .update-message {
+      /* typography — clear, human, soft but visible */
+      font-family: system-ui, -apple-system, 'Segoe UI', 'SF Pro Text', 'Roboto', 'Helvetica Neue', sans-serif;
+      font-weight: 420;
+      font-size: clamp(1.6rem, 7vw, 3.2rem);
+      letter-spacing: -0.01em;
+      color: rgba(255, 255, 255, 0.92);
+      text-align: center;
+      padding: 1.2rem;
+      line-height: 1.35;
+      /* gentle white whisper — barely lit but perfectly readable */
+      text-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+      background: transparent;
+      border: none;
+      max-width: 90vw;
+      word-break: keep-all;
+      transition: all 0.2s ease;
+    }
+
+    /* micro interaction: subtle shift on hover — stays minimal, never disturbs */
+    .update-message:hover {
+      text-shadow: 0 0 18px rgba(255, 255, 255, 0.35);
+      color: rgb(255, 255, 255);
+    }
+
+    /* zero margin, zero UI elements — black screen discipline */
+    ::selection {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+    }
+
+    /* disable any focus ring — nothing flashy, just silence */
+    .update-message:focus {
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- 
+    ONLY one message: "wait for new update 🙂"
+    Black canvas. No loader, no extra icons, no bars.
+    Pure patience. 
+  -->
+  <div class="update-message" aria-label="waiting for future content">
+    wait for new update 🙂
+  </div>
+</body>
+</html>
